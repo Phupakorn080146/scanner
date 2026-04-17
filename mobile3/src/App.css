@@ -1,0 +1,203 @@
+* { box-sizing: border-box; }
+body, html { margin: 0; padding: 0; font-family: sans-serif; background-color: #fff; overscroll-behavior: none; }
+
+.safeArea {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+.header {
+  background-color: #555555;
+  padding: 18px 0;
+  text-align: center;
+}
+
+.headerText {
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-y: auto;
+}
+
+.messengerInput {
+  height: 40px;
+  width: 80%;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  padding: 0 10px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 16px;
+  outline: none;
+}
+
+.cameraOuterContainer {
+  width: 320px;
+  height: 320px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 2px solid #444;
+  margin-bottom: 30px;
+  background-color: #000;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cameraContainer {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+}
+
+.cameraContainer video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover !important;
+}
+
+.cameraContainer canvas {
+  display: none !important;
+}
+
+.overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.3);
+  pointer-events: none;
+  z-index: 10;
+}
+
+.scanFrame {
+  width: 85%;
+  height: 120px;
+  border: 3px solid #ff0000;
+  border-radius: 8px;
+}
+
+.waitText {
+  margin-top: 20px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  background: rgba(0,0,0,0.5);
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.placeholderBox {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f0f0;
+  color: #888;
+}
+
+.manualWrapper {
+  width: 320px;
+  height: 320px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.manualInputContainer {
+  width: 100%;
+  border: 1px solid #888;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.manualInput {
+  height: 50px;
+  width: 100%;
+  padding: 0 20px;
+  font-size: 18px;
+  text-align: center;
+  border: none;
+  outline: none;
+}
+
+.actionContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.saleIdText {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: bold;
+}
+
+.buttonRow {
+  display: flex;
+  gap: 30px;
+}
+
+.actionBtn {
+  padding: 10px 20px;
+  border-radius: 25px;
+  min-width: 90px;
+  text-align: center;
+  cursor: pointer;
+  border: none;
+  font-weight: bold;
+  font-size: 16px;
+  color: #fff;
+}
+
+.btnConfirm {
+  background-color: #1EAC1A;
+}
+
+.btnCancel {
+  background-color: #DD2014;
+}
+
+.bottomNav {
+  display: flex;
+  background-color: #555555;
+  height: 70px;
+}
+
+.navItem {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.navText {
+  color: #aaa;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.navTextActive {
+  color: #fff;
+}
